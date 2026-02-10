@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    background: #1e1e2f;
+    padding: 25px;
+    border-radius: 16px;
+    width: 320px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.search button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #10ac84;
+    color: #fff;
+    cursor: pointer;
+}
+
+.weather img {
+    width: 80px;
+}
+
+.error {
+    color: #ff6b6b;
+    margin-top: 10px;
+}
